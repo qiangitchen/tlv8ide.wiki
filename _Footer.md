@@ -16,3 +16,6 @@ v0.8
 2021-03
 发布正式版
 v1.0
+
+下载可运行程序，请移步[www.tulinxian.com](www.tulinxian.com)
+
