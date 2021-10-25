@@ -17,5 +17,14 @@ v0.8
 发布正式版
 v1.0
 
-下载可运行程序，请移步[www.tulinxian.com](https://www.tulinxian.com)
+2021-06
+发布正式版
+v2.0
+
+
+2021-09
+发布正式版
+v2.1
+
+下载可运行程序，请移步[www.tlv8.com](https://www.tlv8.com)
 
